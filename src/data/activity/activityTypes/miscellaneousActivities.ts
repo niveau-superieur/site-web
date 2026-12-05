@@ -3,6 +3,14 @@ import { activityTags } from '../activityTags'
 
 export const miscellaneousActivities: Activity[] = [
   {
+    name: `Backyard Ultra - Tortue sur vélo elliptique`,
+    date: '2026-11-29',
+    duration: 120,
+    tags: [activityTags.sport, activityTags.other],
+    programs: ['backyardUltraProgram'],
+    description: `Il manque 1 séance de vélo, que je remplace par du vélo elliptique (le vélo est resté à Cesson).\nMais comme chaque fois, c'est un cauchemar d'utiliser cette machine, la synchro bras jambes est tout sauf naturelle, après 10 minutes je ruisselle.\n\nSéance\n2h @ 153-207W (en théorie de l'EF, mais sur vélo elliptique vu mon niveau de maitrise c'était loin d'en être)`,
+  },
+  {
     name: `Triathlon - Vélo elliptique - Sortie libre`,
     date: '2026-08-22',
     duration: 105,
