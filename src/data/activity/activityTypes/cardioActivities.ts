@@ -4,6 +4,14 @@ import { activityTags } from '../activityTags'
 export const cardioActivities: Activity[] = [
   {
     name: `Backyard Ultra - Renforcement musculaire`,
+    date: '2026-12-05',
+    duration: 35,
+    tags: [activityTags.sport, activityTags.cardio],
+    programs: ['backyardUltraProgram'],
+    description: `Répéter 3 fois, 2min de repos entre les circuits, 15" entre les exos :\n- 30" Squats\n- 15" Pistol squat avec chaise jambe droite\n- 15" Pistol squat avec chaise jambe gauche\n- 30" Levée de bassin\n- 15" Fentes avant pied droit devant\n- 15" Fentes latérale à droite\n- 15" Fentes avant pied gauche devant\n- 15" Fentes latérale à gauche\n- 30" Superman\n- 30" Levée de bassin 1 jambe droite\n- 30" Levée de bassin 1 jambe gauche\n- 1' Crunchs\n- 30" Squats avec montée sur pointes de pied\n- 15" Élévations mollet jambe droite\n- 15" Élévations mollet jambe gauche\n- 30" Superman\n- 1' Gainage`,
+  },
+  {
+    name: `Backyard Ultra - Renforcement musculaire`,
     date: '2026-11-18',
     duration: 42,
     tags: [activityTags.sport, activityTags.cardio],
