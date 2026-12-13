@@ -3,6 +3,33 @@ import { activityTags } from '../activityTags'
 
 export const runningActivities: Activity[] = [
   {
+    name: `Backyard Ultra - Corrida de Perros Guirec`,
+    date: '2026-12-12',
+    duration: 38,
+    distance: 9.74,
+    tags: [activityTags.sport, activityTags.running],
+    programs: ['backyardUltraProgram'],
+    description: `Course plaisir et pour tenter un PR sur 10km (aucune idée de ce que c'est d'ailleurs, le dernier 10km c'était la Tro Enez Veur et sûrement pas la meilleure perf)\nJusqu'à quelques minutes avant le départ c'était la tristesse du désespoir la météo, entre pluie et vent, et tout s'est arrêté pour la course !\nPremière fois sur une nocturne, super expérience, à refaire !\nEt merci au bro Pierre Adam d'avoir fait le lièvre pour le sub 40 !\n\nTemps : 38:23\nDistance à la montre : 9.7km\nClassement : 89/835\nClassement catégorie (SEM) : 35/??? (non précisé)`,
+  },
+  {
+    name: `Backyard Ultra - Retour des sorties EF avec des gens !`,
+    date: '2026-12-09',
+    duration: 67,
+    distance: 11.46,
+    tags: [activityTags.sport, activityTags.running],
+    programs: ['backyardUltraProgram'],
+    description: `Après presque 1 mois de sorties solo le mercredi, enfin le retour des sortie avec une partie de la dream team (l'autre partie est toujours en voie de guérison).\n\nSéance\n1h @ 05:10-05:30 min/km`,
+  },
+  {
+    name: `Backyard Ultra - Courte sortie d'affûtage`,
+    date: '2026-12-07',
+    duration: 37,
+    distance: 7.2,
+    tags: [activityTags.sport, activityTags.running],
+    programs: ['backyardUltraProgram'],
+    description: `Petite séance d'affûtage pour la Corrida de Perros Guirec ce samedi.\n\nÉchauffement\n20 min @ 05:10-05:30 min/km\n\nRépéter 2 fois\n1 min 40 @ 4:05 min/km\n1 min 30 récup allure libre\n\nRetour au calme\n5 min @05:10-05:30 min/km`,
+  },
+  {
     name: `Backyard Ultra - La boucle de Rennes Nord`,
     date: '2026-12-05',
     duration: 151,

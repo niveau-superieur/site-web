@@ -3,6 +3,15 @@ import { activityTags } from '../activityTags'
 
 export const cyclingActivities: Activity[] = [
   {
+    name: `Backyard Ultra - Zwift - Calendrier de l'avent 4`,
+    date: '2026-12-13',
+    duration: 18,
+    distance: 7.3,
+    tags: [activityTags.sport, activityTags.virtualCycling],
+    programs: ['zwiftPlatineProgram', 'backyardUltraProgram'],
+    description: `🗺️Grand Central Circuit in New York\n\nSortie libre pour faire circuler le sang dans les jambes après la course, et faire avancer le calendrier qui prend du retard avec 1 semaine sans activité de vélo !`,
+  },
+  {
     name: `Backyard Ultra - Zwift - Encore de l'endurance`,
     date: '2026-12-04',
     duration: 120,
